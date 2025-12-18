@@ -1,0 +1,126 @@
+:root{
+    --basic-blue: #34627c;
+    --light-blue: #d3ecfb;
+    --basci-orange: #f9bd0a;
+    --light-orange: #fcf0cc;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    font-family: sans-serif;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../images/header.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    height: 100px;
+    width: 100%;
+    background-color: var(--basci-orange);
+    padding: 0 10%;
+    box-shadow: 1px 2px 6px var(--basic-blue);
+}
+nav label.logo{
+    font-size: 26px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--basic-blue);
+    padding: 5px 10px;
+    line-height: 100px;
+    border: 2px solid var(--basic-blue);
+    border-radius: 5px;
+
+}
+nav ul{
+    float: right;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 100px;
+    margin-left: 10px;
+}
+nav ul li a{
+    color: var(--basic-blue);
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: capitalize;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    padding: 5px 10px;
+    transition: all 0.5s ease-in-out;
+
+}
+nav ul li a.is-active,
+nav ul li a:hover{
+    border: 2px solid var(--basic-blue);
+
+}
+nav .icon{
+    color: var(--basic-blue);
+    font-size: 26px;
+    line-height: 100px;
+    float: right;
+    cursor: pointer;
+    display: none;
+}
+
+
+/****************************************************/
+@media (max-width: 1048px) {
+    nav{
+        padding: 0 5%;
+    }
+    nav label.logo{
+        font-size: 22px;
+    }
+    nav ul li{
+        margin-left: 5px;
+    }
+    nav ul li a{
+        font-size: 15px;
+    
+    }
+    
+}
+
+@media (max-width: 909px){
+    nav ul{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--basic-blue);
+        top: 100px;
+        left: -100%;
+        text-align: center;
+        transition: all 0.5s ease-in-out;
+
+    }
+    nav ul.show{
+        left: 0;
+    }
+    nav ul li{
+        display: block;
+    }
+    nav ul li a{
+        color: var(--basci-orange);
+        border: 2px solid transparent;
+        letter-spacing: 1.2px;
+    }
+    nav ul li a:hover,
+    nav ul li a.is-active{
+        border: 2px solid var(--basci-orange);  
+    }
+    nav .icon{
+        display: block;
+    }
+}
